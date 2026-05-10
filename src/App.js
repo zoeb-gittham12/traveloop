@@ -283,7 +283,7 @@ function AuthScreen({ onLogin }) {
               {loading ? <span className="loading" /> : (mode === "login" ? "Sign In" : "Create Account")}
             </button>
           </form>
-
+          
           <p style={{ textAlign: "center", fontSize: 14, color: colors.muted }}>
             {mode === "login" ? "Don't have an account?" : "Already have an account?"}{" "}
             <a href="#" style={{ color: colors.gold, fontWeight: 600 }} onClick={() => { setMode(m => m === "login" ? "signup" : "login"); setError(""); }}>
